@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dyslexia Reader Support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fcf5dc; --text: #212126; --muted: #5c5b57; --card: #fffaf0; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #29241c; --text: #ede9df; --muted: #b3ada1; --card: #352f25; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 32px 0 10px; }
+  .lead { color: var(--muted); margin: 0 0 24px; }
+  details { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 0 0 10px; }
+  summary { font-weight: 600; cursor: pointer; }
+  details p, details ol, details ul { margin: 8px 0 0; }
+  details li { margin: 4px 0; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dyslexia Reader Support</h1>
+  <p class="lead">Help for the Dyslexia Reader app on iPhone and iPad, and its Safari extension. Tap a question to open it. To write to us, go to <a href="#contact">Contact</a>.</p>
+
+  <h2>Websites in Safari</h2>
+
+  <details open>
+    <summary>How do I turn on the Safari extension?</summary>
+    <ol>
+      <li>Open the <b>Settings</b> app, then tap <b>Apps › Safari › Extensions</b>. On iOS 17, tap <b>Safari › Extensions</b>.</li>
+      <li>Tap <b>Dyslexia Reader</b> and turn on <b>Allow Extension</b>.</li>
+      <li>Tap <b>All Websites</b> and choose <b>Allow</b>. If you already chose something for one website, this row is called <b>Other Websites</b>.</li>
+    </ol>
+    <p>If you leave it on <b>Ask</b>, a website changes only after you open the Dyslexia Reader panel there and allow it.</p>
+    <p>The app can show you the way: tap the gear button, scroll down, then tap <b>Safari Extension › Show Setup Guide</b>.</p>
+  </details>
+
+  <details>
+    <summary>It doesn't work on any website</summary>
+    <p>Check these in order, then reload the page:</p>
+    <ul>
+      <li>You are in Safari. The extension does not work in other browsers.</li>
+      <li><b>Allow Extension</b> is on, and <b>All Websites</b> (or <b>Other Websites</b>) is set to <b>Allow</b>.</li>
+      <li>In the Dyslexia Reader panel, <b>On This Website</b> is on. If the round button at the top shows a play symbol, the reader is paused: tap it.</li>
+      <li>The page is not in a private tab. Safari keeps extensions like this one off in Private Browsing until you turn on <b>Allow in Private Browsing</b>, on the same Settings page.</li>
+      <li>If you use Safari profiles, turn on the extension for each profile.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>How do I change the size or spacing on a website?</summary>
+    <p>Open the Dyslexia Reader panel in Safari:</p>
+    <ul>
+      <li><b>iPhone:</b> tap the button at the left of the address bar, then <b>Dyslexia Reader</b>.</li>
+      <li><b>iPad:</b> tap the button with a puzzle piece in the address bar, then <b>Dyslexia Reader</b>.</li>
+    </ul>
+    <p>Drag <b>Size</b>, <b>Letter spacing</b>, <b>Word spacing</b> or <b>Line spacing</b>. The page changes while you drag, and the settings are saved for that website.</p>
+    <ul>
+      <li><b>Use on All Sites</b> makes these settings the default for every website that has none of its own.</li>
+      <li>Settings for OpenDyslexic and for fonts you added are kept apart.</li>
+      <li><b>Reset</b> puts the website back to your default. Double-tap a slider to reset only that one.</li>
+      <li>If the button says <b>Reset to Original</b>, it removes your default, for all websites that use it.</li>
+      <li>The sliders in the app change only text in the app. Websites have their own.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>How do I turn it off?</summary>
+    <p>For one website: open the Dyslexia Reader panel and turn off <b>On This Website</b>. The page goes back to how it was, and the panel remembers it.</p>
+    <p>For all websites: tap the round pause button at the top of the panel. Tap it again to resume.</p>
+  </details>
+
+  <details>
+    <summary>Some text on a page didn't change</summary>
+    <p>Some text can't be changed, or keeps its own font on purpose:</p>
+    <ul>
+      <li>Text inside pictures, and in frames such as embedded posts and some web mail.</li>
+      <li>Code, maths and icons, so that they stay readable.</li>
+      <li>A few websites that force their own font.</li>
+      <li>Languages OpenDyslexic has no letters for. See <a href="#languages">Which languages work?</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>A button or menu is cut off, or a page looks wrong</summary>
+    <p>OpenDyslexic is wider than most fonts, so words in narrow places may not fit. Make <b>Size</b> or <b>Letter spacing</b> a little smaller for that website, or turn off <b>On This Website</b>. If a page still looks wrong, please <a href="#contact">tell us</a>.</p>
+  </details>
+
+  <details>
+    <summary>Why does Settings say it can read passwords and credit cards?</summary>
+    <p>Safari shows that warning because the extension is allowed to change web pages. To show a page in OpenDyslexic, the extension looks at the page's text, styles and layout on your device. It does not read passwords, and it does not save anything from the page or send it to anyone. See the <a href="privacy.html">privacy policy</a>.</p>
+  </details>
+
+  <h2>Reading and writing in the app</h2>
+
+  <details>
+    <summary>How do I read my own text?</summary>
+    <p>Copy the text in another app, open Dyslexia Reader and tap the paste button at the top left. You can also type in <b>Write</b>. If there is already text, the new text is added to it. To start with an empty page, tap the menu with three dots, then <b>Clear Text</b>.</p>
+    <p> Tap <b>Read</b> for a clean page with all your settings. It opens again where you stopped reading.</p>
+    <p>Tap the gear button for size, spacing, bold, page colour and light or dark. Letter and word spacing show in <b>Read</b>, not in <b>Write</b>.</p>
+  </details>
+
+  <details>
+    <summary>Why does it say "Share First Part as Image"?</summary>
+    <p>A long text is too tall for one picture, so the picture holds the first part. To send all of it, use <b>Share Text</b> or <b>Copy All Text</b> in the menu with three dots. Those send plain text, without the font.</p>
+  </details>
+
+  <details>
+    <summary>Can I use OpenDyslexic in other apps?</summary>
+    <p>Yes, in apps that let you choose a font, such as Pages, Keynote and Numbers. Tap the gear button, scroll down, then tap <b>Use in Other Apps › Install OpenDyslexic on This Device</b>. The same button removes it again. It does not change the font in other apps' own menus and text.</p>
+  </details>
+
+  <details id="languages" open>
+    <summary>Which languages work?</summary>
+    <p>OpenDyslexic has Latin, Greek and Cyrillic letters. That covers English and most European languages, and others such as Turkish, Vietnamese, Indonesian and Swahili. Languages in other scripts, such as Arabic, Hebrew, Hindi, Thai, Chinese, Japanese and Korean, are shown in your device's own font.</p>
+  </details>
+
+  <h2>Your own fonts and purchases</h2>
+
+  <details>
+    <summary>What is free, and what costs money?</summary>
+    <p>The app, the Safari extension and OpenDyslexic are free. There are two optional purchases:</p>
+    <ul>
+      <li><b>Custom Fonts</b> lets you add font files of your own. You pay once. It is not a subscription, and no extra fonts are included.</li>
+      <li><b>Tips</b> are a way to support the app. They unlock nothing.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>How do I add my own font?</summary>
+    <ol>
+      <li>Download a <b>.ttf</b> or <b>.otf</b> file and save it in the Files app. If it is a .zip file, tap it in Files to open it. Only add fonts you are allowed to use.</li>
+      <li>In Dyslexia Reader, tap the gear button, scroll down to Font, tap <b>Change</b>, then <b>Add a Font…</b> The first time, this shows the Custom Fonts purchase. After you buy it, tap <b>Add a Font…</b> again.</li>
+      <li>Choose the file. If there is a bold file too, choose both, so that bold text looks right.</li>
+      <li>Tap the new font in the list to use it.</li>
+    </ol>
+    <p>Websites in Safari change too when you go back to the page. A large font can take a few seconds. If it doesn't appear, open the Dyslexia Reader panel on that page.</p>
+    <p>One font can be at most 3.5 MB, all its files together. Files that hold several fonts (.ttc) and web fonts (.woff) don't work.</p>
+  </details>
+
+  <details>
+    <summary>How do I go back to OpenDyslexic, or delete a font?</summary>
+    <p>Tap the gear button, scroll down to Font and tap <b>Change</b>. Tap <b>OpenDyslexic</b> to go back to it. To delete a font you added, swipe left on it and tap <b>Delete</b>. The file in the Files app stays.</p>
+  </details>
+
+  <details>
+    <summary>I bought Custom Fonts, but it is locked again</summary>
+    <p>Tap the gear button, scroll down to Font, then tap <b>Change</b>, <b>Add a Font…</b> and <b>Restore Purchase</b>. Use the same Apple Account you bought it with. You don't pay again.</p>
+    <p>On another device with the same Apple Account, Custom Fonts normally unlocks by itself. If it is still locked, restore the purchase in the same way. Then add your font files again: the app does not copy fonts, text or settings between devices.</p>
+  </details>
+
+  <details>
+    <summary>How do I get a refund?</summary>
+    <p>Apple handles all payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. After a refund of Custom Fonts, the fonts you added are locked. OpenDyslexic comes back the next time you open the app, and then on websites too.</p>
+  </details>
+
+  <h2>Privacy</h2>
+
+  <details>
+    <summary>Does it collect my data?</summary>
+    <p>No. The app and the extension send nothing about you to us, and there are no accounts, ads or tracking. Your text, fonts and settings are kept on your device. So are the names of websites you changed the settings for. See the <a href="privacy.html">privacy policy</a>.</p>
+  </details>
+
+  <h2 id="contact">Contact</h2>
+  <p>Found a page that looks wrong, need help, or have an idea? Email <a href="mailto:dyslexiaappsupport@icloud.com?subject=Dyslexia%20Reader">dyslexiaappsupport@icloud.com</a>. If it is about a website, add its address, but leave out anything private in it. We use your email only to answer you and to fix the problem.</p>
+</main>
+</body>
+</html>
